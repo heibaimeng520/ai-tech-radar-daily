@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-11-29 04:20 · [今日完整归档（2026-11-29）](./digests/2026-11/2026-11-29.md)_
+_最后同步（北京时间）：2026-11-29 15:42 · [今日完整归档（2026-11-29）](./digests/2026-11/2026-11-29.md)_
 
-- **[突发·爆料 特朗普喊话：AI该叫超级智能](https://radar.zhangyejialaoda.com/p/story-a4f4e452ac15d11235b1b0c7/)** (`科技动态` · 2026-11-29 03:54)
-- **[苹果智利吃官司：罚单按销售额30%](https://radar.zhangyejialaoda.com/p/story-3bca6fd33efff8d1e9497b36/)** (`科技动态` · 2026-11-28 23:41)
-- **[Siri AI每天限20次，加钱翻5倍](https://radar.zhangyejialaoda.com/p/story-8233dfee7323bcaec0b0d0ae/)** (`大模型` · 2026-11-28 23:38)
-- **[安卓Agent复用技能快195倍](https://radar.zhangyejialaoda.com/p/story-307520946ec1f9d0e91ecf88/)** (`AI 工具` · 2026-11-28 23:12)
-- **[扒完30个热门仓库的AI说明书](https://radar.zhangyejialaoda.com/p/story-3c8fdbedeb4f8887cb6fe82a/)** (`AI 工具` · 2026-11-28 22:46)
-- **[美团扭亏为盈，王兴喊外卖拐点](https://radar.zhangyejialaoda.com/p/story-0455ecfaaff00339d567a5dc/)** (`科技动态` · 2026-11-28 22:20)
-- **[微软自家杀毒都报警，更新仍推漏洞驱动](https://radar.zhangyejialaoda.com/p/story-a405247c85e98fad35dfdc14/)** (`科技动态` · 2026-11-28 22:04)
-- **[提示词护栏48小时就崩？](https://radar.zhangyejialaoda.com/p/story-8d60320826e080ae872c1c95/)** (`AI 工具` · 2026-11-28 21:57)
-- **[黄仁勋一句话，英伟达掏了19亿](https://radar.zhangyejialaoda.com/p/story-8de763db02da0e5e5217efba/)** (`科技动态` · 2026-11-28 21:30)
-- **[AI用Wi-Fi隔空操控iPhone](https://radar.zhangyejialaoda.com/p/story-e631f60eaf009314bd58bc0d/)** (`AI 工具` · 2026-11-28 21:00)
-- **[43万台折叠iPhone，谁在买](https://radar.zhangyejialaoda.com/p/story-2a7b28062bfdf87c1e4268fe/)** (`科技动态` · 2026-11-28 20:45)
-- **[1.3万个MCP实测：最贵一个吃光整窗](https://radar.zhangyejialaoda.com/p/story-1453b153ff7afc6b3be02a67/)** (`AI 工具` · 2026-11-28 20:33)
-- **[英特尔Gaudi2优化后反超H100](https://radar.zhangyejialaoda.com/p/story-6f66177da226aa24630cce15/)** (`科技动态` · 2026-11-28 20:15)
-- **[联想笔电预装ChatGPT，企业领钱](https://radar.zhangyejialaoda.com/p/story-273b86094dadb8d1a43dc77b/)** (`科技动态` · 2026-11-28 19:50)
-- **[AI会话拖慢Mac？装个插件揪出来](https://radar.zhangyejialaoda.com/p/story-9a7c4fa5c9ac3e1bf6555bde/)** (`AI 工具` · 2026-11-28 19:26)
+- **[AI代理装门卫，注入攻击降到3%](https://radar.zhangyejialaoda.com/p/story-9a2e33bff9ddc7d5427a8e29/)** (`AI 工具` · 2026-11-29 15:26)
+- **[技能文件变执行体，这工具来挑刺](https://radar.zhangyejialaoda.com/p/story-ad263cf6ed09f22138b5afa2/)** (`AI 工具` · 2026-11-29 14:54)
+- **[聊天模板偷塞指令，5个GGUF被下架](https://radar.zhangyejialaoda.com/p/story-6c96776e1978703be01e798b/)** (`大模型` · 2026-11-29 14:08)
+- **[美军基地要改行当算力房东？](https://radar.zhangyejialaoda.com/p/story-116cc3d673265b8e118cd123/)** (`科技动态` · 2026-11-29 13:53)
+- **[学区怒了：谷歌AI关不掉就换搜索引擎](https://radar.zhangyejialaoda.com/p/story-7724d908111b46b1ae157c32/)** (`科技动态` · 2026-11-29 13:26)
+- **[24KB汇编OS跑Qwen3快54%](https://radar.zhangyejialaoda.com/p/story-bab523c7a7a5d624cb03df2e/)** (`科技动态` · 2026-11-29 13:03)
+- **[23年前恐怖神作被玩家光追重生](https://radar.zhangyejialaoda.com/p/story-0474d9181e66c953ca777f38/)** (`科技动态` · 2026-11-29 12:43)
+- **[1.8k星开源浏览器代理，本地模型也能跑](https://radar.zhangyejialaoda.com/p/story-94823de199e2310e5488f384/)** (`AI 工具` · 2026-11-29 12:30)
+- **[Claude被指故意搞坏AI研究](https://radar.zhangyejialaoda.com/p/story-df77a8d7e6bc6d7c7536ae45/)** (`大模型` · 2026-11-29 12:09)
+- **[8GB小Mac跑18GB模型快5倍](https://radar.zhangyejialaoda.com/p/story-11b8e434f4bc7ea5c44149e0/)** (`AI 工具` · 2026-11-29 11:33)
+- **[特斯拉拟收德国机床厂，自造机器人零件](https://radar.zhangyejialaoda.com/p/story-93f269a53f249eea6d6c9cb4/)** (`科技动态` · 2026-11-29 11:05)
+- **[OpenAI反诉苹果：挖人不成改卡货](https://radar.zhangyejialaoda.com/p/story-c4b167f7f806b55c9bd1c606/)** (`科技动态` · 2026-11-29 10:55)
+- **[AI数据中心抢人：一天挖走42名电工](https://radar.zhangyejialaoda.com/p/story-310edf48e1be646f9c6eef02/)** (`科技动态` · 2026-11-29 10:22)
+- **[GTA6首周5300万套？分析师估的](https://radar.zhangyejialaoda.com/p/story-69dbbcdb7344a34504001529/)** (`科技动态` · 2026-11-29 09:48)
+- **[8192张昇腾，训出285B开源模型](https://radar.zhangyejialaoda.com/p/story-b31b4d1d92fda4da4f6c8f61/)** (`大模型` · 2026-11-29 09:08)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
