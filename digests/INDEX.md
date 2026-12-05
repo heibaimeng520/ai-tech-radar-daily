@@ -2,6 +2,7 @@
 
 > 在线阅读最新内容：<https://radar.zhangyejialaoda.com/> · [按主题浏览](https://radar.zhangyejialaoda.com/topic/) · [站内全部归档](https://radar.zhangyejialaoda.com/archive/)
 
+- [2026-12-05](./2026-12/2026-12-05.md)
 - [2026-12-04](./2026-12/2026-12-04.md)
 - [2026-12-03](./2026-12/2026-12-03.md)
 - [2026-12-02](./2026-12/2026-12-02.md)
