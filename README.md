@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-12-20 13:20 · [今日完整归档（2026-12-20）](./digests/2026-12/2026-12-20.md)_
+_最后同步（北京时间）：2026-12-21 01:24 · [今日完整归档（2026-12-21）](./digests/2026-12/2026-12-21.md)_
 
-- **[8B侦探0破10案，日志立大功](https://radar.zhangyejialaoda.com/p/story-c27c2d93d04e180505c23eae/)** (`AI 工具` · 2026-12-20 13:16)
-- **[特斯拉芯片厂投资8个月暴涨167%](https://radar.zhangyejialaoda.com/p/story-47fde8defc06fbf6ecdbfb7a/)** (`科技动态` · 2026-12-20 12:48)
-- **[Kimi新Flash曝光：1M上下文](https://radar.zhangyejialaoda.com/p/story-c890574860c52be6e2efce44/)** (`大模型` · 2026-12-20 12:36)
-- **[Codex评论区里的假修复藏着木马](https://radar.zhangyejialaoda.com/p/story-69409391dcca332bda7678e8/)** (`AI 工具` · 2026-12-20 12:00)
-- **[AI要借你的SSH密钥？先过它这一关](https://radar.zhangyejialaoda.com/p/story-edbf63b3fd038522fdde934e/)** (`AI 工具` · 2026-12-20 11:54)
-- **[马斯克摊牌Grok：赚钱或交数据](https://radar.zhangyejialaoda.com/p/story-aecd0183ff9d3bb723f41837/)** (`科技动态` · 2026-12-20 11:22)
-- **[连《金融时报》也押注：阿莫迪兄妹当选](https://radar.zhangyejialaoda.com/p/story-8c678351b8b18c7d13abbef1/)** (`科技动态` · 2026-12-20 10:24)
-- **[新闻周刊告AI：每篇索赔15万美元](https://radar.zhangyejialaoda.com/p/story-687dab4aae84318fd0dea2de/)** (`科技动态` · 2026-12-20 09:31)
-- **[怕抄作业Claude被限制教人训模型](https://radar.zhangyejialaoda.com/p/story-6a41145e8c42cf900dcb2e6a/)** (`大模型` · 2026-12-20 09:14)
-- **[一个账号靠PR顺走9个项目密钥](https://radar.zhangyejialaoda.com/p/story-766279f7d5d14c72f9c42a05/)** (`科技动态` · 2026-12-20 08:25)
-- **[AI写稿快7.6%，评论区冷两成](https://radar.zhangyejialaoda.com/p/story-fbec0a0a2621a78ea7d31379/)** (`科技动态` · 2026-12-19 23:54)
-- **[前员工爆料：AI大厂为抢发松绑安全](https://radar.zhangyejialaoda.com/p/story-a99c6c9ba564fe3753f9eacf/)** (`科技动态` · 2026-12-19 23:29)
-- **[AI三四个月造GTA6？别闹了](https://radar.zhangyejialaoda.com/p/story-b17f2fbfd07a386d2c3c70bd/)** (`科技动态` · 2026-12-19 23:01)
-- **[美的联合广东国资拟设10亿AI基金](https://radar.zhangyejialaoda.com/p/story-5cbb9efd3d6a663db5f6095b/)** (`科技动态` · 2026-12-19 22:45)
-- **[智能体缺的不是MCP，是应用商店](https://radar.zhangyejialaoda.com/p/story-55bd9dd8f4bd98c4c85d8096/)** (`AI 工具` · 2026-12-19 22:30)
+- **[849美元游戏整机竟配4GB显卡](https://radar.zhangyejialaoda.com/p/story-b48628b9a798022d31ad98c2/)** (`科技动态` · 2026-12-20 23:43)
+- **[AI代理狂刷token，预算拦得住？](https://radar.zhangyejialaoda.com/p/story-74c7d17ba56304c147055e29/)** (`AI 工具` · 2026-12-20 23:31)
+- **[温度飙到2.0也没崩，功劳全在过滤器](https://radar.zhangyejialaoda.com/p/story-2100db10284fcdcb9f781723/)** (`大模型` · 2026-12-20 23:14)
+- **[三星钱包内测 AI 购物智能体](https://radar.zhangyejialaoda.com/p/story-90fa37896dcba4190aa590c9/)** (`AI 工具` · 2026-12-20 22:49)
+- **[《不义联盟3》2027年4月27日见](https://radar.zhangyejialaoda.com/p/story-395f3eb4069d5d6fcfe5e24f/)** (`科技动态` · 2026-12-20 22:38)
+- **[FAA吹哨人：AI空管系统把管制员整懵了](https://radar.zhangyejialaoda.com/p/story-eea2e5520836a5ecc388f611/)** (`科技动态` · 2026-12-20 22:13)
+- **[WhatsApp AI助手：别碰红线](https://radar.zhangyejialaoda.com/p/story-dc8f1532ce4afe2a65677778/)** (`AI 工具` · 2026-12-20 21:50)
+- **[OpenAI又宣称攻破百万美元数学难题](https://radar.zhangyejialaoda.com/p/story-8eb530568dbecf8eab5cd348/)** (`大模型` · 2026-12-20 21:12)
+- **[AI省了手却累坏脑？研究有说法](https://radar.zhangyejialaoda.com/p/story-63d9dc8e9c4ada24f2c759e0/)** (`科技动态` · 2026-12-20 20:50)
+- **[OpenAI桌宠会砍价：省20美元](https://radar.zhangyejialaoda.com/p/story-a7709595f587bf41cd79c3c2/)** (`AI 工具` · 2026-12-20 20:37)
+- **[AI记忆总瞎编？345道陷阱拷问](https://radar.zhangyejialaoda.com/p/story-5c88bd75f519f911b78c22cb/)** (`AI 工具` · 2026-12-20 20:10)
+- **[24GB内存硬跑33.6GB大模型](https://radar.zhangyejialaoda.com/p/story-46eccdd944359449a47bc38d/)** (`AI 工具` · 2026-12-20 19:47)
+- **[任天堂专利：卡带数据用神经网络来压一压](https://radar.zhangyejialaoda.com/p/story-b3c5f9679fa51648eecf5b66/)** (`大模型` · 2026-12-20 19:09)
+- **[小米座舱上新：支付宝助手、腾讯云游戏](https://radar.zhangyejialaoda.com/p/story-22f5dd6afe17b194f9bec0b6/)** (`科技动态` · 2026-12-20 18:48)
+- **[🇨🇳 20999元华为Mate X8典藏版开卖](https://radar.zhangyejialaoda.com/p/story-4647a4d4ba46b6f17f9c0a59/)** (`科技动态` · 2026-12-20 18:28)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
