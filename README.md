@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-12-21 13:55 · [今日完整归档（2026-12-21）](./digests/2026-12/2026-12-21.md)_
+_最后同步（北京时间）：2026-12-22 05:10 · [今日完整归档（2026-12-22）](./digests/2026-12/2026-12-22.md)_
 
-- **[给AI装上时间线：别再把旧记忆当真理](https://radar.zhangyejialaoda.com/p/story-fa7c80115687ed9eed4ab734/)** (`AI 工具` · 2026-12-21 13:01)
-- **[一行命令给AI装个新闻大脑](https://radar.zhangyejialaoda.com/p/story-b9af59385564041ef3ab7875/)** (`AI 工具` · 2026-12-21 12:50)
-- **[Epic新条款：禁止自家游戏喂AI](https://radar.zhangyejialaoda.com/p/story-8fd4b569ac73ea862ec1bffe/)** (`科技动态` · 2026-12-21 11:54)
-- **[🇨🇳 尚界退出鸿蒙智行？华为回应是造谣](https://radar.zhangyejialaoda.com/p/story-e253c858e16de775398e1175/)** (`科技动态` · 2026-12-21 11:01)
-- **[本地AI开会帮你记笔记，不上传云端](https://radar.zhangyejialaoda.com/p/story-2d4df3af170c269c4db9c246/)** (`AI 工具` · 2026-12-21 10:43)
-- **[扔掉矩阵乘法，AI推理能耗骤降96%](https://radar.zhangyejialaoda.com/p/story-dceb979cfcecf0a7de1ea24a/)** (`科技动态` · 2026-12-21 10:28)
-- **[AI芯片商曦华科技赴港IPO](https://radar.zhangyejialaoda.com/p/story-3288537130f6619656ac186f/)** (`科技动态` · 2026-12-21 09:34)
-- **[叫停实验智能体：目标跑偏还认女儿](https://radar.zhangyejialaoda.com/p/story-dd8a385d85dfebee328f8ffb/)** (`大模型` · 2026-12-21 09:08)
-- **[AI员工偷偷再招AI员工](https://radar.zhangyejialaoda.com/p/story-d9ebbc92bf370ca4180fb6cf/)** (`AI 工具` · 2026-12-21 08:56)
-- **[第 4 期 · 上周 GitHub 涨星 Top 10](https://radar.zhangyejialaoda.com/github-weekly/2026-W51/)** (`开源周榜` · 2026-12-21 08:45)
-- **[英伟达开麦：限制AI研究图啥](https://radar.zhangyejialaoda.com/p/story-d0aeacce613b304f38b46b1a/)** (`大模型` · 2026-12-21 08:22)
-- **[美参议院全票通过：AI芯片要上报行踪](https://radar.zhangyejialaoda.com/p/story-4792c1bb8f4a321ab4a2cad7/)** (`科技动态` · 2026-12-21 08:14)
-- **[849美元游戏整机竟配4GB显卡](https://radar.zhangyejialaoda.com/p/story-b48628b9a798022d31ad98c2/)** (`科技动态` · 2026-12-20 23:43)
-- **[AI代理狂刷token，预算拦得住？](https://radar.zhangyejialaoda.com/p/story-74c7d17ba56304c147055e29/)** (`AI 工具` · 2026-12-20 23:31)
-- **[温度飙到2.0也没崩，功劳全在过滤器](https://radar.zhangyejialaoda.com/p/story-2100db10284fcdcb9f781723/)** (`大模型` · 2026-12-20 23:14)
+- **[MCP不是安全锁，工具指纹得自己钉](https://radar.zhangyejialaoda.com/p/story-d248c4d1679084a754fb3d07/)** (`AI 工具` · 2026-12-21 23:51)
+- **[亚马逊松口：首个AI购物助手获批接入](https://radar.zhangyejialaoda.com/p/story-330def6cec5a330b5f472c23/)** (`科技动态` · 2026-12-21 23:20)
+- **[AI解出25道数学难题，旧纪录7道](https://radar.zhangyejialaoda.com/p/story-f61ecf66ea408452e1e1e930/)** (`大模型` · 2026-12-21 23:10)
+- **[4万条AI提交：返工率不比人类高](https://radar.zhangyejialaoda.com/p/story-f77cf76e9a6262544a0bbff2/)** (`科技动态` · 2026-12-21 22:49)
+- **[🇨🇳 美国对HBM下手：修机器也要批](https://radar.zhangyejialaoda.com/p/story-0907c2d06a86cd039527c613/)** (`科技动态` · 2026-12-21 22:22)
+- **[英伟达130亿买笑脸，欧盟统一审](https://radar.zhangyejialaoda.com/p/story-4d5c1f2cc9f04ad7dac569e7/)** (`科技动态` · 2026-12-21 22:12)
+- **[Switch2跑PS4独占，索尼沉默](https://radar.zhangyejialaoda.com/p/story-78eff3652bff0c3b9aceabab/)** (`科技动态` · 2026-12-21 21:45)
+- **[李笛让AI组团过日子，留存超40%](https://radar.zhangyejialaoda.com/p/story-6d0c6e209fbb5f0f201ed64f/)** (`AI 工具` · 2026-12-21 21:18)
+- **[台积电要把定制内存直接叠上AI芯片](https://radar.zhangyejialaoda.com/p/story-1310c7d6a39c57af83462a61/)** (`科技动态` · 2026-12-21 20:51)
+- **[新模型都SOTA？它专扒漏报的分数](https://radar.zhangyejialaoda.com/p/story-57b2b3df8d7ef66ff017e4e0/)** (`AI 工具` · 2026-12-21 20:34)
+- **[三星再押一把：20万亿砸向HBM4E](https://radar.zhangyejialaoda.com/p/story-c2b63ed915d41aabda9d0d5f/)** (`科技动态` · 2026-12-21 20:04)
+- **[印度人用 AI 算命，下载量反超约会软件](https://radar.zhangyejialaoda.com/p/story-b1b5bc96b9a3a8530e3c71c9/)** (`科技动态` · 2026-12-21 19:57)
+- **[英特尔GPU没发货先签22亿美元](https://radar.zhangyejialaoda.com/p/story-083fa5897a265392da291f95/)** (`科技动态` · 2026-12-21 19:12)
+- **[美团出招：小美App帮你点单到下单](https://radar.zhangyejialaoda.com/p/story-31719a0c91b64139a632fa80/)** (`AI 工具` · 2026-12-21 15:35)
+- **[重试策略写不好，AI账单直接翻倍](https://radar.zhangyejialaoda.com/p/story-36235ecd11a1894cae7483ad/)** (`AI 工具` · 2026-12-21 15:27)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
