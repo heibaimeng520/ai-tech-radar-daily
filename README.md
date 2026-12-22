@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-12-22 14:51 · [今日完整归档（2026-12-22）](./digests/2026-12/2026-12-22.md)_
+_最后同步（北京时间）：2026-12-23 03:28 · [今日完整归档（2026-12-23）](./digests/2026-12/2026-12-23.md)_
 
-- **[英伟达开源牌遇变数，国会要查开放模型](https://radar.zhangyejialaoda.com/p/story-5f1733c4a9e2b0ac91373e41/)** (`科技动态` · 2026-12-22 14:03)
-- **[5美元树莓派，把A30X核心翻倍](https://radar.zhangyejialaoda.com/p/story-e36c7d19e188087618bc2636/)** (`科技动态` · 2026-12-22 13:53)
-- **[Kimi 首款 Flash 上线，白菜价](https://radar.zhangyejialaoda.com/p/story-4ac5b262c4fe0017cb35fcc6/)** (`大模型` · 2026-12-22 13:34)
-- **[三星新2nm芯片：GPU提速33%](https://radar.zhangyejialaoda.com/p/story-84511a4ada895819955e3759/)** (`科技动态` · 2026-12-22 13:13)
-- **[AI给二手手机开履历，融资1.05亿美元](https://radar.zhangyejialaoda.com/p/story-08fff1deb01efeb8334f9a78/)** (`科技动态` · 2026-12-22 12:57)
-- **[AI替老程序员啃ETL迁移硬骨头](https://radar.zhangyejialaoda.com/p/story-9e543fcbff617f40997ab45d/)** (`大模型` · 2026-12-22 12:32)
-- **[OpenAI最强模型不零售了：只卖巨头](https://radar.zhangyejialaoda.com/p/story-1c250e414359175286878d32/)** (`大模型` · 2026-12-22 12:03)
-- **[卖蛋白粉的汤臣倍健砸7000万投月之暗面](https://radar.zhangyejialaoda.com/p/story-4286d070c09eb288a97b2eb6/)** (`科技动态` · 2026-12-22 11:33)
-- **[谷歌把AI编程搬进手机，躺床也能指挥写码](https://radar.zhangyejialaoda.com/p/story-d17d622fad04da0b8a2baf20/)** (`AI 工具` · 2026-12-22 11:20)
-- **[DeepSeek要收钱 按量不包月](https://radar.zhangyejialaoda.com/p/story-9270b6196721e9036605ebff/)** (`科技动态` · 2026-12-22 10:48)
-- **[🇨🇳 DeepSeek要收费了？按量计费](https://radar.zhangyejialaoda.com/p/story-493d41777566f9ff1b54c826/)** (`科技动态` · 2026-12-22 09:53)
-- **[参议院AI芯片法案过关 三星或可豁免](https://radar.zhangyejialaoda.com/p/story-3495469e451eb3406ba90d1a/)** (`科技动态` · 2026-12-22 09:02)
-- **[大厂抢能源专家，年薪48.5万美元](https://radar.zhangyejialaoda.com/p/story-7b4597df70dca5c5179bc5b1/)** (`科技动态` · 2026-12-22 08:45)
-- **[Claude 5.6能搓3D模型了](https://radar.zhangyejialaoda.com/p/story-6838d88b404768ba945fa5b9/)** (`大模型` · 2026-12-22 08:38)
-- **[Anthropic入纳指就跌超10%](https://radar.zhangyejialaoda.com/p/story-df8a1910e972cec341ef0224/)** (`科技动态` · 2026-12-22 08:02)
+- **[突发 Qwen 0.31：64线程上限没了](https://radar.zhangyejialaoda.com/p/story-5c6aa1081477401db5f87259/)** (`AI 工具` · 2026-12-23 00:17)
+- **[突发 Kimi K3.2 Flash 已在豆包工作与 TRAE 同步上线](https://radar.zhangyejialaoda.com/p/story-5972a513a706e6769652d559/)** (`AI 工具` · 2026-12-23 00:16)
+- **[突发·爆料 GTA 6发售月余，仅11%玩家打通主线](https://radar.zhangyejialaoda.com/p/story-31c22e55701f5c9a31390544/)** (`科技动态` · 2026-12-23 00:16)
+- **[突发·爆料 AI宪法升级v2：管住更自主的AI](https://radar.zhangyejialaoda.com/p/story-0109088940f486f9828f4d5d/)** (`大模型` · 2026-12-23 00:13)
+- **[突发·爆料 AI帮你约饭，还替你把理由藏好](https://radar.zhangyejialaoda.com/p/story-4c52ee71632dee04b24119e7/)** (`AI 工具` · 2026-12-23 00:12)
+- **[突发 无锡首个昇腾 950DT 算力集群上线](https://radar.zhangyejialaoda.com/p/story-4f39679e244eb4040ee12297/)** (`科技动态` · 2026-12-23 00:09)
+- **[黑魂3硬塞DLSS！60帧变120](https://radar.zhangyejialaoda.com/p/story-1725803ff44dde85d75326cd/)** (`AI 工具` · 2026-12-22 23:42)
+- **[不让友商上，印度组织喊封Muse](https://radar.zhangyejialaoda.com/p/story-fd11a2c641581e401db4cd12/)** (`科技动态` · 2026-12-22 23:23)
+- **[以色列政府砸7.78亿美元买AI算力](https://radar.zhangyejialaoda.com/p/story-14e0b5266816333984582ad0/)** (`科技动态` · 2026-12-22 23:12)
+- **[VLC装AI字幕，离线翻200种语言](https://radar.zhangyejialaoda.com/p/story-e0105e6a44586dcf7e182f4c/)** (`AI 工具` · 2026-12-22 22:41)
+- **[甲骨文押注AI，员工目标10万以下](https://radar.zhangyejialaoda.com/p/story-50bf491c440bda00d969d2aa/)** (`科技动态` · 2026-12-22 22:33)
+- **[OpenAI新模型：九成芯片设计过关](https://radar.zhangyejialaoda.com/p/story-7c592dd9af642de4e3d102ff/)** (`大模型` · 2026-12-22 22:08)
+- **[12GB显卡跑35B模型，太阳能换钱](https://radar.zhangyejialaoda.com/p/story-6605216c70943f68e559e8e8/)** (`AI 工具` · 2026-12-22 21:52)
+- **[AI 两周手搓 1.8GB 虚幻引擎游戏](https://radar.zhangyejialaoda.com/p/story-e974f60989e2e55369dc72ea/)** (`大模型` · 2026-12-22 21:19)
+- **[德国DDR5内存价指数飙到614%](https://radar.zhangyejialaoda.com/p/story-cbd6b1658a2088dd769df42d/)** (`科技动态` · 2026-12-22 20:47)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
