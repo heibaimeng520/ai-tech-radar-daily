@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-12-25 14:30 · [今日完整归档（2026-12-25）](./digests/2026-12/2026-12-25.md)_
+_最后同步（北京时间）：2026-12-26 02:51 · [今日完整归档（2026-12-26）](./digests/2026-12/2026-12-26.md)_
 
-- **[日本砸7万亿日元押注AI半导体](https://radar.zhangyejialaoda.com/p/story-ac0adb1211b9483dea22f96c/)** (`科技动态` · 2026-12-25 14:04)
-- **[AI助阵，新加坡110万人信息遭泄露](https://radar.zhangyejialaoda.com/p/story-39e4ea77072b9e9e058ca439/)** (`科技动态` · 2026-12-25 13:42)
-- **[临床AI自改程序，错误率23.3%](https://radar.zhangyejialaoda.com/p/story-26d775e11e1f2b96a3ba917e/)** (`大模型` · 2026-12-25 13:30)
-- **[苹果市值逼近德国GDP，6万亿倒计时](https://radar.zhangyejialaoda.com/p/story-f2b70945b57b2408e21b189f/)** (`科技动态` · 2026-12-25 13:04)
-- **[开源AI抱团进国会叫板OpenAI](https://radar.zhangyejialaoda.com/p/story-95c35847bb56a9c1e8f28b49/)** (`科技动态` · 2026-12-25 12:53)
-- **[AI逼疯电费，硅光芯片第一股上市](https://radar.zhangyejialaoda.com/p/story-4186eb5b10ab8a239537e737/)** (`科技动态` · 2026-12-25 12:23)
-- **[微软曝光黑客与AI对话：谁让你全偷走的？](https://radar.zhangyejialaoda.com/p/story-c16b8c76589d21920acb566f/)** (`大模型` · 2026-12-25 12:07)
-- **[哈基米的 Antigravity（反重力）额度重置了](https://radar.zhangyejialaoda.com/p/story-a2d1e027066f0259e1bf8cfc/)** (`AI 工具` · 2026-12-25 11:49)
-- **[一次跑分说快2倍，重测12次只剩10%](https://radar.zhangyejialaoda.com/p/story-ec1c6ed63b9581fa179231e3/)** (`AI 工具` · 2026-12-25 11:40)
-- **[突发 快手可灵V4上新：参考视频直接改片](https://radar.zhangyejialaoda.com/p/story-ccf26bc2c97177949dfc133a/)** (`大模型` · 2026-12-25 11:32)
-- **[AI智能体自选目标，攻遍51个美政府机构](https://radar.zhangyejialaoda.com/p/story-28a5e01e36ba188f90bc2d15/)** (`AI 工具` · 2026-12-25 11:00)
-- **[突发·爆料 主播让AI代打堡垒之夜，Epic急了](https://radar.zhangyejialaoda.com/p/story-1380e79c07963db3fe0c87eb/)** (`科技动态` · 2026-12-25 10:43)
-- **[曝字节AI掌门吴永辉将离职回硅谷](https://radar.zhangyejialaoda.com/p/story-ea7fd6cfa4f3962aa0814e76/)** (`科技动态` · 2026-12-25 10:15)
-- **[首尔请50万青年白嫖AI一年](https://radar.zhangyejialaoda.com/p/story-6021098445e32e257b409ed2/)** (`科技动态` · 2026-12-25 09:49)
-- **[百万颗AI卫星排队上天，天文台慌了](https://radar.zhangyejialaoda.com/p/story-1b78428c69923011a0336828/)** (`科技动态` · 2026-12-25 08:45)
+- **[AI代打电话，韩国公务员被缠3小时](https://radar.zhangyejialaoda.com/p/story-8c913d3753372fd559ff83e6/)** (`科技动态` · 2026-12-25 23:55)
+- **[跨7模拟器练RL,机器人成功率80%](https://radar.zhangyejialaoda.com/p/story-67437041ba2463b0d762d6d6/)** (`大模型` · 2026-12-25 23:31)
+- **[语音AI打断不灵？都怪音频队列太长](https://radar.zhangyejialaoda.com/p/story-24964c5da09ae3076761066d/)** (`AI 工具` · 2026-12-25 23:17)
+- **[亚马逊AI代理开门一条缝，佣金谈不拢](https://radar.zhangyejialaoda.com/p/story-e1843d78fe58e08e1994f5a9/)** (`科技动态` · 2026-12-25 22:55)
+- **[o1幕后推手离职，转投架构革命派](https://radar.zhangyejialaoda.com/p/story-2fcb6696a64b11e5a92f5a99/)** (`大模型` · 2026-12-25 22:35)
+- **[韩国排查8901名AI作弊嫌疑人](https://radar.zhangyejialaoda.com/p/story-1494032fed01009e07f15f0b/)** (`科技动态` · 2026-12-25 22:16)
+- **[三星海力士狂发奖金，60万亿韩元待发](https://radar.zhangyejialaoda.com/p/story-0b52821e9f29c76c6256da5c/)** (`科技动态` · 2026-12-25 21:32)
+- **[Meta内部言论：AI训练白嫖内容不分钱](https://radar.zhangyejialaoda.com/p/story-525ffd465a91c11c00ecc727/)** (`科技动态` · 2026-12-25 21:03)
+- **[央媒实测八款AI：问政策仅一款答全](https://radar.zhangyejialaoda.com/p/story-1da4101d08c848bde12b96a2/)** (`科技动态` · 2026-12-25 20:52)
+- **[32B模型4bit竟要27.5G显存](https://radar.zhangyejialaoda.com/p/story-5c15104d1edb95651c603641/)** (`大模型` · 2026-12-25 20:25)
+- **[AI代理群查代码：先找茬再投票](https://radar.zhangyejialaoda.com/p/story-f03ab9216093ddcecb023571/)** (`AI 工具` · 2026-12-25 20:12)
+- **[AI拍胸脯说完成？8条假汇报全被抓](https://radar.zhangyejialaoda.com/p/story-26a60a6558912dde2d74bd3e/)** (`AI 工具` · 2026-12-25 19:56)
+- **[孙正义5000亿美元AI项目卡壳](https://radar.zhangyejialaoda.com/p/story-481fd2211daec12ef2614abf/)** (`科技动态` · 2026-12-25 19:32)
+- **[任天堂把图像识别公司攥到七成股份](https://radar.zhangyejialaoda.com/p/story-6101913cb6301f0ff761dd0e/)** (`科技动态` · 2026-12-25 19:08)
+- **[MCP服务器还没干活先烧10万token](https://radar.zhangyejialaoda.com/p/story-d4f1c7bda2d21c4c310a44ec/)** (`AI 工具` · 2026-12-25 18:47)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
