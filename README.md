@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-12-25 02:58 · [今日完整归档（2026-12-25）](./digests/2026-12/2026-12-25.md)_
+_最后同步（北京时间）：2026-12-25 14:30 · [今日完整归档（2026-12-25）](./digests/2026-12/2026-12-25.md)_
 
-- **[7款国产大模型写年终总结，集体双标现场](https://radar.zhangyejialaoda.com/p/story-43b47b4bc696da69368014bc/)** (`大模型` · 2026-12-24 23:40)
-- **[特斯拉买下德国机床厂，为机器人造机器](https://radar.zhangyejialaoda.com/p/story-26550184b5f52218929da8d3/)** (`科技动态` · 2026-12-24 23:27)
-- **[95B模型塞进MacBook零换页](https://radar.zhangyejialaoda.com/p/story-5b50c83712adfd28ad53c581/)** (`AI 工具` · 2026-12-24 23:02)
-- **[OpenAI 重启测试写诗求婚的AI](https://radar.zhangyejialaoda.com/p/story-70b6a6367853d148c51527de/)** (`大模型` · 2026-12-24 22:58)
-- **[AI黑客1秒变招，求助暴涨3000%](https://radar.zhangyejialaoda.com/p/story-b86cf7b9bec8ea8882a6892f/)** (`科技动态` · 2026-12-24 22:30)
-- **[4B小模型不打字，直接开赛车夺冠](https://radar.zhangyejialaoda.com/p/story-c9885c0b0f7202180e87ec96/)** (`大模型` · 2026-12-24 22:14)
-- **[台积电满载97%，2nm还得加钱抢](https://radar.zhangyejialaoda.com/p/story-bc273351bc906488ba82deaa/)** (`科技动态` · 2026-12-24 21:37)
-- **[荷兰禁售Meta眼镜，违规日罚十万欧](https://radar.zhangyejialaoda.com/p/story-293b702098c95b66e391d292/)** (`科技动态` · 2026-12-24 21:25)
-- **[删号没删干净？零LLM审计518单](https://radar.zhangyejialaoda.com/p/story-a83d4b0d8c0faf63e6fdc81a/)** (`AI 工具` · 2026-12-24 20:42)
-- **[苹果触屏MacBook Pro首销遇冷](https://radar.zhangyejialaoda.com/p/story-ef3ffecea6f979030a294e1c/)** (`科技动态` · 2026-12-24 20:37)
-- **[国产AI抗体结构预测首选率达82%](https://radar.zhangyejialaoda.com/p/story-bd04b8f812a44698e26e420c/)** (`大模型` · 2026-12-24 20:17)
-- **[特斯拉无方向盘新车20万自己开上门](https://radar.zhangyejialaoda.com/p/story-69a6d715fbacf2b7c8557125/)** (`科技动态` · 2026-12-24 19:36)
-- **[上下文翻16倍，完整率只涨0.3点](https://radar.zhangyejialaoda.com/p/story-3bd677234ca0bd9f63afd5ae/)** (`AI 工具` · 2026-12-24 19:14)
-- **[突发·爆料 三星让ChatGPT接管你的客厅](https://radar.zhangyejialaoda.com/p/story-88fb007d61ab0cb6ffb847fd/)** (`AI 工具` · 2026-12-24 18:30)
-- **[小米7.79亿港元加注中创新航](https://radar.zhangyejialaoda.com/p/story-2ce80da4a7e8998efd643afc/)** (`科技动态` · 2026-12-24 17:52)
+- **[日本砸7万亿日元押注AI半导体](https://radar.zhangyejialaoda.com/p/story-ac0adb1211b9483dea22f96c/)** (`科技动态` · 2026-12-25 14:04)
+- **[AI助阵，新加坡110万人信息遭泄露](https://radar.zhangyejialaoda.com/p/story-39e4ea77072b9e9e058ca439/)** (`科技动态` · 2026-12-25 13:42)
+- **[临床AI自改程序，错误率23.3%](https://radar.zhangyejialaoda.com/p/story-26d775e11e1f2b96a3ba917e/)** (`大模型` · 2026-12-25 13:30)
+- **[苹果市值逼近德国GDP，6万亿倒计时](https://radar.zhangyejialaoda.com/p/story-f2b70945b57b2408e21b189f/)** (`科技动态` · 2026-12-25 13:04)
+- **[开源AI抱团进国会叫板OpenAI](https://radar.zhangyejialaoda.com/p/story-95c35847bb56a9c1e8f28b49/)** (`科技动态` · 2026-12-25 12:53)
+- **[AI逼疯电费，硅光芯片第一股上市](https://radar.zhangyejialaoda.com/p/story-4186eb5b10ab8a239537e737/)** (`科技动态` · 2026-12-25 12:23)
+- **[微软曝光黑客与AI对话：谁让你全偷走的？](https://radar.zhangyejialaoda.com/p/story-c16b8c76589d21920acb566f/)** (`大模型` · 2026-12-25 12:07)
+- **[哈基米的 Antigravity（反重力）额度重置了](https://radar.zhangyejialaoda.com/p/story-a2d1e027066f0259e1bf8cfc/)** (`AI 工具` · 2026-12-25 11:49)
+- **[一次跑分说快2倍，重测12次只剩10%](https://radar.zhangyejialaoda.com/p/story-ec1c6ed63b9581fa179231e3/)** (`AI 工具` · 2026-12-25 11:40)
+- **[突发 快手可灵V4上新：参考视频直接改片](https://radar.zhangyejialaoda.com/p/story-ccf26bc2c97177949dfc133a/)** (`大模型` · 2026-12-25 11:32)
+- **[AI智能体自选目标，攻遍51个美政府机构](https://radar.zhangyejialaoda.com/p/story-28a5e01e36ba188f90bc2d15/)** (`AI 工具` · 2026-12-25 11:00)
+- **[突发·爆料 主播让AI代打堡垒之夜，Epic急了](https://radar.zhangyejialaoda.com/p/story-1380e79c07963db3fe0c87eb/)** (`科技动态` · 2026-12-25 10:43)
+- **[曝字节AI掌门吴永辉将离职回硅谷](https://radar.zhangyejialaoda.com/p/story-ea7fd6cfa4f3962aa0814e76/)** (`科技动态` · 2026-12-25 10:15)
+- **[首尔请50万青年白嫖AI一年](https://radar.zhangyejialaoda.com/p/story-6021098445e32e257b409ed2/)** (`科技动态` · 2026-12-25 09:49)
+- **[百万颗AI卫星排队上天，天文台慌了](https://radar.zhangyejialaoda.com/p/story-1b78428c69923011a0336828/)** (`科技动态` · 2026-12-25 08:45)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
