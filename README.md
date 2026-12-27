@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-12-27 14:03 · [今日完整归档（2026-12-27）](./digests/2026-12/2026-12-27.md)_
+_最后同步（北京时间）：2026-12-28 02:08 · [今日完整归档（2026-12-28）](./digests/2026-12/2026-12-28.md)_
 
-- **[投机解码快四成，写新故事却没动静](https://radar.zhangyejialaoda.com/p/story-d59893b301a6c87e687d54be/)** (`大模型` · 2026-12-27 13:45)
-- **[圣安地列斯居然跑进 3DS 掌机](https://radar.zhangyejialaoda.com/p/story-eeb59f1b2a0ffb9f711e881f/)** (`AI 工具` · 2026-12-27 13:23)
-- **[滑动窗口砍上下文，KV账单反涨13%](https://radar.zhangyejialaoda.com/p/story-f6359b1a5f8c52a86090ba46/)** (`AI 工具` · 2026-12-27 13:01)
-- **[关掉训练开关？一个点赞就反悔](https://radar.zhangyejialaoda.com/p/story-07f003df10da22c93a634e06/)** (`AI 工具` · 2026-12-27 12:57)
-- **[🇨🇳 AI当黑客，支付结算账户被划走数百万](https://radar.zhangyejialaoda.com/p/story-4f7c154d3b2e715862a99830/)** (`科技动态` · 2026-12-27 12:11)
-- **[50条MCP安装命令，竟无一条锁版本](https://radar.zhangyejialaoda.com/p/story-e2e8cf6c89d0c137a304de84/)** (`AI 工具` · 2026-12-27 11:34)
-- **[PS5新固件一周被破，AI也搭把手](https://radar.zhangyejialaoda.com/p/story-993000a0278dc1b042f4a2d2/)** (`科技动态` · 2026-12-27 11:18)
-- **[裸机AI：3090每秒吐300+词](https://radar.zhangyejialaoda.com/p/story-d255e9023a575c91dd69cb23/)** (`AI 工具` · 2026-12-27 10:38)
-- **[索尼用PS玩家数据训AI，没退出选项](https://radar.zhangyejialaoda.com/p/story-f97a47c95d98f660e90aa8e4/)** (`科技动态` · 2026-12-27 10:19)
-- **[多轮Agent失忆：缓存34万直坠0](https://radar.zhangyejialaoda.com/p/story-cbafd08ed57c3c1aae5aef31/)** (`AI 工具` · 2026-12-27 09:40)
-- **[连ChatGPT也防AI爬虫](https://radar.zhangyejialaoda.com/p/story-e2475bfb0e400e391c29ed6e/)** (`科技动态` · 2026-12-27 09:19)
-- **[天马给机器人做了一张会眨眼的柔性脸](https://radar.zhangyejialaoda.com/p/story-60cfa2d25f78a163d8ff4a62/)** (`科技动态` · 2026-12-27 08:01)
-- **[突发·爆料 深度求索 Harness 全文搜会话](https://radar.zhangyejialaoda.com/p/story-376dffa5ada35310c9c54652/)** (`AI 工具` · 2026-12-27 07:16)
-- **[AI要抢饭碗，德国配音圈先内讧](https://radar.zhangyejialaoda.com/p/story-5c4cfd982cd45d72439d683e/)** (`科技动态` · 2026-12-26 23:47)
-- **[Steam Deck销量暴跌75%](https://radar.zhangyejialaoda.com/p/story-395b5e673ba5c1e20bdbfcc6/)** (`科技动态` · 2026-12-26 23:30)
+- **[AI写俱乐部战报：别让它编比分](https://radar.zhangyejialaoda.com/p/story-3840f4b09c88ea72ea33638c/)** (`AI 工具` · 2026-12-27 23:44)
+- **[45行Python手搓安全Agent](https://radar.zhangyejialaoda.com/p/story-c31feb4672da0d749f4e332f/)** (`AI 工具` · 2026-12-27 23:37)
+- **[Orso：GitHub仓库就是CMS](https://radar.zhangyejialaoda.com/p/story-9a4d186449e43032e50b2b62/)** (`AI 工具` · 2026-12-27 23:05)
+- **[EZTV沦陷：下载剧集全变恶意exe](https://radar.zhangyejialaoda.com/p/story-a129284d767e22d34db796af/)** (`科技动态` · 2026-12-27 22:55)
+- **[反编译才几天，辐射4 Mod帧率直接翻倍](https://radar.zhangyejialaoda.com/p/story-71052ee5bb85572d97bed359/)** (`AI 工具` · 2026-12-27 22:32)
+- **[给AI编码助手立规矩，最土的办法赢了](https://radar.zhangyejialaoda.com/p/story-513e84264925162c194f3200/)** (`AI 工具` · 2026-12-27 22:05)
+- **[韩国教授停用Claude：疑被偷灵感](https://radar.zhangyejialaoda.com/p/story-4edde822a036436fc08e791c/)** (`科技动态` · 2026-12-27 21:57)
+- **[9.11比9.9大！韩国全民AI翻车](https://radar.zhangyejialaoda.com/p/story-ddb212aefb3733f2714b22b8/)** (`大模型` · 2026-12-27 21:17)
+- **[任天堂电池套件开卖，玩家一算沉默了](https://radar.zhangyejialaoda.com/p/story-6a78825a69dc6c444c5c5291/)** (`科技动态` · 2026-12-27 20:49)
+- **[6GB显卡跑本地AI查文档，快15倍](https://radar.zhangyejialaoda.com/p/story-6eccaaff863b3e0d78183608/)** (`AI 工具` · 2026-12-27 20:27)
+- **[跑分60%飙到100%，换的不是模型](https://radar.zhangyejialaoda.com/p/story-d5dc2e96871fda64e39f473c/)** (`AI 工具` · 2026-12-27 20:19)
+- **[五家网页转MD实测：只有它扛住反爬](https://radar.zhangyejialaoda.com/p/story-051204fb3c9bc5643526c257/)** (`AI 工具` · 2026-12-27 19:43)
+- **[🇨🇳 微短剧前十月近55万部，AI剧超九成](https://radar.zhangyejialaoda.com/p/story-e9d8872eb5c7a7dbf0dda021/)** (`科技动态` · 2026-12-27 19:20)
+- **[海力士HBM4E提前量产，32GB](https://radar.zhangyejialaoda.com/p/story-54bb463a51861f1270732dd2/)** (`科技动态` · 2026-12-27 19:13)
+- **[还没答辩就被抢，量子创业融资140亿](https://radar.zhangyejialaoda.com/p/story-a8d9a551ed316c5cd645893e/)** (`科技动态` · 2026-12-27 18:40)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
