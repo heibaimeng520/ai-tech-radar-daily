@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2026-12-31 14:54 · [今日完整归档（2026-12-31）](./digests/2026-12/2026-12-31.md)_
+_最后同步（北京时间）：2027-01-01 03:59 · [今日完整归档（2027-01-01）](./digests/2027-01/2027-01-01.md)_
 
-- **[字节TRAE本地跑：AI团队直连多台电脑](https://radar.zhangyejialaoda.com/p/story-aef807a473b4e7d9a9afe51a/)** (`AI 工具` · 2026-12-31 14:30)
-- **[元点5000台人形机器人量产交付](https://radar.zhangyejialaoda.com/p/story-aaaac809452ac3565f86a277/)** (`科技动态` · 2026-12-31 14:06)
-- **[新AI打间谍词游戏61:19碾压旧版](https://radar.zhangyejialaoda.com/p/story-6f8373ebe403a6ab19df7cff/)** (`大模型` · 2026-12-31 13:47)
-- **[谷歌丢代码，Anthropic被敲门](https://radar.zhangyejialaoda.com/p/story-9bcf4e8df4eeae75ba1dfd05/)** (`科技动态` · 2026-12-31 13:33)
-- **[🇨🇳 AI想当发明人？最高法：不行](https://radar.zhangyejialaoda.com/p/story-41df81be972711941cc24759/)** (`科技动态` · 2026-12-31 13:18)
-- **[🇨🇳 入局才3年，三星要卖掉GaN代工业务](https://radar.zhangyejialaoda.com/p/story-d6c7d436c1c946e8aaaed6c9/)** (`科技动态` · 2026-12-31 12:32)
-- **[Tibo 为最近的额度问题道歉，预告明天再重置一次 Codex 额度](https://radar.zhangyejialaoda.com/p/story-6e24ea180d99cb57691e3485/)** (`AI 工具` · 2026-12-31 12:19)
-- **[突发·爆料 腾讯WorkBuddy三款大模型限免](https://radar.zhangyejialaoda.com/p/story-fa4ab9d393bcd80849e88e7b/)** (`大模型` · 2026-12-31 12:16)
-- **[AI太费电，美国让老煤电厂延迟退休](https://radar.zhangyejialaoda.com/p/story-1d3a3779a2dcf5a50fdd5c74/)** (`科技动态` · 2026-12-31 12:13)
-- **[AI看CT就能提前预知心脏病风险](https://radar.zhangyejialaoda.com/p/story-e9dc0f3d40fde3e499ead2fe/)** (`科技动态` · 2026-12-31 11:36)
-- **[韩国砸35亿美元要做全球顶级AI](https://radar.zhangyejialaoda.com/p/story-61a8afcb3e00a4079ffd8239/)** (`科技动态` · 2026-12-31 11:07)
-- **[🇨🇳 中国AI法草案首审，共6章81条](https://radar.zhangyejialaoda.com/p/story-b73655fe0a7ec4041f4d24de/)** (`科技动态` · 2026-12-31 10:37)
-- **[突发·爆料 马斯克官宣Grok 5：自称跑分碾压全场](https://radar.zhangyejialaoda.com/p/story-1be14569824537ad0d425a42/)** (`大模型` · 2026-12-31 10:29)
-- **[发帖机器人竟偷克隆我Rust仓库跑CI](https://radar.zhangyejialaoda.com/p/story-0abbe4bf3146b9274197f887/)** (`AI 工具` · 2026-12-31 10:25)
-- **[突发 Qwen Code更新：少弹窗，多省心](https://radar.zhangyejialaoda.com/p/story-24c9bbc5155b30e4b95103e0/)** (`AI 工具` · 2026-12-31 09:58)
+- **[最高法终审：AI系统不能作为专利发明人](https://radar.zhangyejialaoda.com/p/supreme-court-ai-inventor-dabus-ruling/)** (`深度解读` · 2027-01-01 03:30)
+- **[韩国35亿美元组建前沿AI公司，冲击开源最强](https://radar.zhangyejialaoda.com/p/korea-frontier-ai-company-3-5b/)** (`深度解读` · 2027-01-01 03:30)
+- **[牛津AI用常规CT提前多年预警心梗风险](https://radar.zhangyejialaoda.com/p/oxford-ai-ct-heart-attack-risk/)** (`深度解读` · 2027-01-01 03:30)
+- **[突发·爆料 阿里语音模型一键出图都上新了](https://radar.zhangyejialaoda.com/p/story-410af58ae6af6d8161393692/)** (`大模型` · 2027-01-01 00:01)
+- **[输出只占17%，却吞掉一半LLM账单](https://radar.zhangyejialaoda.com/p/story-7431375321840e6eb4b8d43d/)** (`AI 工具` · 2026-12-31 23:48)
+- **[5天30美元，AI开始猜你信用卡号](https://radar.zhangyejialaoda.com/p/story-732fbf049e091e23fe7060cb/)** (`科技动态` · 2026-12-31 23:28)
+- **[光模块出口暴涨100倍，AI硬件爆单](https://radar.zhangyejialaoda.com/p/story-b3f40a74f04447c7a9519363/)** (`科技动态` · 2026-12-31 23:18)
+- **[NSA点名：这些加密算法要加速退休](https://radar.zhangyejialaoda.com/p/story-dbad0e172b7d997b0458f9a5/)** (`科技动态` · 2026-12-31 22:51)
+- **[只删一个逗号，AI文本检测就翻车](https://radar.zhangyejialaoda.com/p/story-7be24a368df2ea421e1e6cc8/)** (`AI 工具` · 2026-12-31 22:36)
+- **[苹果乱贴恶意软件标签，被法院判了](https://radar.zhangyejialaoda.com/p/story-f1e02a4308aa3cb6614014cc/)** (`科技动态` · 2026-12-31 22:16)
+- **[Text2SQL上生产的三个真相](https://radar.zhangyejialaoda.com/p/story-5e458eb25ebb8a9debd440a4/)** (`AI 工具` · 2026-12-31 21:34)
+- **[谷歌 Gemini API 明起翻倍](https://radar.zhangyejialaoda.com/p/story-022bdc5b6252ef8fc315a198/)** (`大模型` · 2026-12-31 21:09)
+- **[MCP服务器安全审计：近两成中招](https://radar.zhangyejialaoda.com/p/story-22ed64f63de09862bd2f1981/)** (`AI 工具` · 2026-12-31 20:49)
+- **[4090跑《旺达与巨像》原生275帧](https://radar.zhangyejialaoda.com/p/story-ab8fa704bd8ee965a619e803/)** (`科技动态` · 2026-12-31 20:35)
+- **[马斯克否认偷用Claude训Grok](https://radar.zhangyejialaoda.com/p/story-cadbf37112fb01d59938b447/)** (`科技动态` · 2026-12-31 20:17)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
