@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2027-01-01 03:59 · [今日完整归档（2027-01-01）](./digests/2027-01/2027-01-01.md)_
+_最后同步（北京时间）：2027-01-01 15:18 · [今日完整归档（2027-01-01）](./digests/2027-01/2027-01-01.md)_
 
-- **[最高法终审：AI系统不能作为专利发明人](https://radar.zhangyejialaoda.com/p/supreme-court-ai-inventor-dabus-ruling/)** (`深度解读` · 2027-01-01 03:30)
-- **[韩国35亿美元组建前沿AI公司，冲击开源最强](https://radar.zhangyejialaoda.com/p/korea-frontier-ai-company-3-5b/)** (`深度解读` · 2027-01-01 03:30)
-- **[牛津AI用常规CT提前多年预警心梗风险](https://radar.zhangyejialaoda.com/p/oxford-ai-ct-heart-attack-risk/)** (`深度解读` · 2027-01-01 03:30)
-- **[突发·爆料 阿里语音模型一键出图都上新了](https://radar.zhangyejialaoda.com/p/story-410af58ae6af6d8161393692/)** (`大模型` · 2027-01-01 00:01)
-- **[输出只占17%，却吞掉一半LLM账单](https://radar.zhangyejialaoda.com/p/story-7431375321840e6eb4b8d43d/)** (`AI 工具` · 2026-12-31 23:48)
-- **[5天30美元，AI开始猜你信用卡号](https://radar.zhangyejialaoda.com/p/story-732fbf049e091e23fe7060cb/)** (`科技动态` · 2026-12-31 23:28)
-- **[光模块出口暴涨100倍，AI硬件爆单](https://radar.zhangyejialaoda.com/p/story-b3f40a74f04447c7a9519363/)** (`科技动态` · 2026-12-31 23:18)
-- **[NSA点名：这些加密算法要加速退休](https://radar.zhangyejialaoda.com/p/story-dbad0e172b7d997b0458f9a5/)** (`科技动态` · 2026-12-31 22:51)
-- **[只删一个逗号，AI文本检测就翻车](https://radar.zhangyejialaoda.com/p/story-7be24a368df2ea421e1e6cc8/)** (`AI 工具` · 2026-12-31 22:36)
-- **[苹果乱贴恶意软件标签，被法院判了](https://radar.zhangyejialaoda.com/p/story-f1e02a4308aa3cb6614014cc/)** (`科技动态` · 2026-12-31 22:16)
-- **[Text2SQL上生产的三个真相](https://radar.zhangyejialaoda.com/p/story-5e458eb25ebb8a9debd440a4/)** (`AI 工具` · 2026-12-31 21:34)
-- **[谷歌 Gemini API 明起翻倍](https://radar.zhangyejialaoda.com/p/story-022bdc5b6252ef8fc315a198/)** (`大模型` · 2026-12-31 21:09)
-- **[MCP服务器安全审计：近两成中招](https://radar.zhangyejialaoda.com/p/story-22ed64f63de09862bd2f1981/)** (`AI 工具` · 2026-12-31 20:49)
-- **[4090跑《旺达与巨像》原生275帧](https://radar.zhangyejialaoda.com/p/story-ab8fa704bd8ee965a619e803/)** (`科技动态` · 2026-12-31 20:35)
-- **[马斯克否认偷用Claude训Grok](https://radar.zhangyejialaoda.com/p/story-cadbf37112fb01d59938b447/)** (`科技动态` · 2026-12-31 20:17)
+- **[GPU当房产抵押？3500亿在排队](https://radar.zhangyejialaoda.com/p/story-0f0c1634059bc49c136486d6/)** (`科技动态` · 2027-01-01 14:34)
+- **[AI爬虫爱不爱你的站？一个CLI查](https://radar.zhangyejialaoda.com/p/story-bf593d8767534ba6171a83dc/)** (`AI 工具` · 2027-01-01 14:00)
+- **[🇨🇳 零跑年销破百万，小米交付43万辆](https://radar.zhangyejialaoda.com/p/story-2dad9d8a460b62f94dc63ba9/)** (`科技动态` · 2027-01-01 13:47)
+- **[太空数据中心获批：最多8.8万颗卫星](https://radar.zhangyejialaoda.com/p/story-e363c698dbb204c92dbb249b/)** (`科技动态` · 2027-01-01 13:33)
+- **[涨超74%的AI新贵，刚被爆料又挨告](https://radar.zhangyejialaoda.com/p/story-0dc8c3852d282f7268dc81e2/)** (`科技动态` · 2027-01-01 13:07)
+- **[混搭音箱也能组立体声了](https://radar.zhangyejialaoda.com/p/story-0915d8f85553b90f9a41de64/)** (`AI 工具` · 2027-01-01 12:47)
+- **[突发 通义编程助手深夜更新，权限先问人](https://radar.zhangyejialaoda.com/p/story-1dea60a960ca456145e67448/)** (`AI 工具` · 2027-01-01 12:32)
+- **[DuckDB内存爆了怎么办？源码级拆解](https://radar.zhangyejialaoda.com/p/story-b804273e44be9488e8caace5/)** (`AI 工具` · 2027-01-01 12:29)
+- **[AI巨头纷纷请外部裁判看住自己](https://radar.zhangyejialaoda.com/p/story-c12b47d986c142139a509e82/)** (`科技动态` · 2027-01-01 12:18)
+- **[老工程师带AI团队重制FF6神作](https://radar.zhangyejialaoda.com/p/story-64f7d1216ccd23ec1eafc2b0/)** (`AI 工具` · 2027-01-01 11:05)
+- **[Codex 额度已全面重置！](https://radar.zhangyejialaoda.com/p/story-f6dad34394ba0c61cedb4ca5/)** (`AI 工具` · 2027-01-01 10:19)
+- **[14B本地模型100%合规，靠微内核](https://radar.zhangyejialaoda.com/p/story-ef8c013fd8ebe2bf70954834/)** (`AI 工具` · 2027-01-01 09:13)
+- **[昇腾单卡解码破5000 tok/s](https://radar.zhangyejialaoda.com/p/story-71a1a271eb964bf25700259a/)** (`科技动态` · 2027-01-01 08:53)
+- **[AI解出黎曼猜想，数学家直呼看不懂](https://radar.zhangyejialaoda.com/p/story-3e567ddae446f2b870d4f2e7/)** (`大模型` · 2027-01-01 08:30)
+- **[🇨🇳 小米2026很猛，2027内存要命](https://radar.zhangyejialaoda.com/p/story-57bca11e7be573f2df449ee9/)** (`科技动态` · 2027-01-01 08:14)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
