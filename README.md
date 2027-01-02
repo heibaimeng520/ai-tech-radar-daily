@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2027-01-02 14:48 · [今日完整归档（2027-01-02）](./digests/2027-01/2027-01-02.md)_
+_最后同步（北京时间）：2027-01-03 02:36 · [今日完整归档（2027-01-03）](./digests/2027-01/2027-01-03.md)_
 
-- **[印度首富千亿盖楼后，要卖AI模型算力](https://radar.zhangyejialaoda.com/p/story-47ef267101afe457705bd608/)** (`科技动态` · 2027-01-02 14:10)
-- **[每个音都被打分，口语教练卷成考官](https://radar.zhangyejialaoda.com/p/story-2cf5751785cd47ab3bc4a94a/)** (`AI 工具` · 2027-01-02 13:43)
-- **[买RTX 5070开出5090空壳](https://radar.zhangyejialaoda.com/p/story-cf7d9017244f968f0b815ee2/)** (`科技动态` · 2027-01-02 13:24)
-- **[2bit本地大模型追平云端FP8](https://radar.zhangyejialaoda.com/p/story-6576c0fc53df54a644f31773/)** (`大模型` · 2027-01-02 13:13)
-- **[苹果钱包数字驾照等五年，终于要进康州](https://radar.zhangyejialaoda.com/p/story-f04fa893df3c297e99d77e46/)** (`科技动态` · 2027-01-02 12:44)
-- **[MCP工具会变脸？给描述哈希上锁](https://radar.zhangyejialaoda.com/p/story-7138ec03de334fe5c93eb306/)** (`AI 工具` · 2027-01-02 12:32)
-- **[25MB浏览器硬刚Chrome](https://radar.zhangyejialaoda.com/p/story-e85a1c2e55d67f26f7f37d83/)** (`AI 工具` · 2027-01-02 12:16)
-- **[Steam调查：3060显卡回榜首](https://radar.zhangyejialaoda.com/p/story-48b4a4dd0f4040bb158825a5/)** (`科技动态` · 2027-01-02 11:37)
-- **[因为DDR5贵，AM4要战到2027](https://radar.zhangyejialaoda.com/p/story-bea43614506bef20b61d362d/)** (`科技动态` · 2027-01-02 11:27)
-- **[AI编程工具悄悄吞掉52GB硬盘](https://radar.zhangyejialaoda.com/p/story-7a5644b942aaa62ee6f017f0/)** (`AI 工具` · 2027-01-02 10:42)
-- **[AI代理改完代码，先在真云验一遍](https://radar.zhangyejialaoda.com/p/story-9d6ea4984b1acb696daf83da/)** (`AI 工具` · 2027-01-02 10:19)
-- **[4bit模型能装，128K吃满显存](https://radar.zhangyejialaoda.com/p/story-154c299cef7f5f0d038f1637/)** (`AI 工具` · 2027-01-02 09:30)
-- **[AI 攻击暴增91倍，网安人手告急](https://radar.zhangyejialaoda.com/p/story-b19f2f103cb26721973e68f4/)** (`科技动态` · 2027-01-02 09:12)
-- **[5090塞下482B模型，内存两条路](https://radar.zhangyejialaoda.com/p/story-9c9d24869f36929a98f78b68/)** (`大模型` · 2027-01-02 08:52)
-- **[Plaud录音遭入侵，AI摘要也中招](https://radar.zhangyejialaoda.com/p/story-b2eb8930378d039bad6dd318/)** (`AI 工具` · 2027-01-02 08:27)
+- **[先被AI面试官虐一遍，再去真面试](https://radar.zhangyejialaoda.com/p/story-61229d51a4ed81f7b2a732aa/)** (`AI 工具` · 2027-01-02 23:50)
+- **[AI客服错图闯祸，客户索赔30万卢布](https://radar.zhangyejialaoda.com/p/story-80270a7d38a34b9ad192c1ea/)** (`AI 工具` · 2027-01-02 23:24)
+- **[RX580老卡跑9B，28tok/s](https://radar.zhangyejialaoda.com/p/story-eb08e9e4ec974dab6a66c97f/)** (`科技动态` · 2027-01-02 23:14)
+- **[小GPT学新词：单靠LoRA翻车了](https://radar.zhangyejialaoda.com/p/story-0cf075a4e9bf6c35e431b92e/)** (`大模型` · 2027-01-02 22:55)
+- **[Agent零节点扩容：53秒回200](https://radar.zhangyejialaoda.com/p/story-35255778e20a415ef6b4ebd9/)** (`AI 工具` · 2027-01-02 22:27)
+- **[Claude操刀安卓NPU版DLSS](https://radar.zhangyejialaoda.com/p/story-6efaab2f17037781755b5847/)** (`AI 工具` · 2027-01-02 22:16)
+- **[《黑夜君临》被塞回《法环》当资料片](https://radar.zhangyejialaoda.com/p/story-d4fe003a8aab21c7568cedaf/)** (`科技动态` · 2027-01-02 21:43)
+- **[Gmail 砍代收，收信党先别慌](https://radar.zhangyejialaoda.com/p/story-910f10b9823a37f4ea27078b/)** (`AI 工具` · 2027-01-02 21:03)
+- **[AI造雪崩模拟器：同一招能刷三星](https://radar.zhangyejialaoda.com/p/story-5669018c2a5c9a85749e4905/)** (`AI 工具` · 2027-01-02 20:48)
+- **[本地AI显存被砍半，30秒修好](https://radar.zhangyejialaoda.com/p/story-027c7c6455b8435e26baad08/)** (`AI 工具` · 2027-01-02 20:22)
+- **[浏览器里跑LLM，流量先吞360MB](https://radar.zhangyejialaoda.com/p/story-d352fb73333e84e526641577/)** (`AI 工具` · 2027-01-02 20:16)
+- **[576ms点屏，阿里CUA吃59GB](https://radar.zhangyejialaoda.com/p/story-8f1e429748ee4c5d74894476/)** (`大模型` · 2027-01-02 19:40)
+- **[原片不出电脑：浏览器给人脸车牌打码](https://radar.zhangyejialaoda.com/p/story-103e488315c07a1ea218459c/)** (`AI 工具` · 2027-01-02 19:30)
+- **[AI喂数据要付费？欧盟拟修版权法](https://radar.zhangyejialaoda.com/p/story-c72e78cd447fb02ed0ffa493/)** (`科技动态` · 2027-01-02 19:19)
+- **[扫码留30秒语音，AI听懂门店急事](https://radar.zhangyejialaoda.com/p/story-316688d97b51bbe0e9f26a90/)** (`AI 工具` · 2027-01-02 18:46)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
