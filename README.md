@@ -31,23 +31,23 @@
 ## 📰 最新精选 AI 资讯（每日自动同步）
 
 <!-- LATEST-FEED:START -->
-_最后同步（北京时间）：2027-01-02 04:06 · [今日完整归档（2027-01-02）](./digests/2027-01/2027-01-02.md)_
+_最后同步（北京时间）：2027-01-02 14:48 · [今日完整归档（2027-01-02）](./digests/2027-01/2027-01-02.md)_
 
-- **[OpenAI、Anthropic等按白宫协议引入外部AI安全监督](https://radar.zhangyejialaoda.com/p/frontier-ai-external-audit-white-house/)** (`深度解读` · 2027-01-02 03:31)
-- **[美国批准第二座太空数据中心，8.8万颗算力卫星意味着什么？](https://radar.zhangyejialaoda.com/p/fcc-starcloud-space-data-center-approval/)** (`深度解读` · 2027-01-02 03:30)
-- **[神经符号微内核让本地14B模型达100%合规](https://radar.zhangyejialaoda.com/p/neuro-symbolic-mcp-microkernel-local-llm-compliance/)** (`深度解读` · 2027-01-02 03:30)
-- **[🇨🇳 元戎启行研发重组，阮翀统一掌舵](https://radar.zhangyejialaoda.com/p/story-e0f9c3d0fa9ce0756d3bc770/)** (`科技动态` · 2027-01-01 23:57)
-- **[《血源》民间PC版新引擎，帧数翻倍](https://radar.zhangyejialaoda.com/p/story-0bd3cc8645c10ff0e2b5d5a4/)** (`科技动态` · 2027-01-01 23:25)
-- **[停用Claude后，聊天标题仍外泄](https://radar.zhangyejialaoda.com/p/story-496579af1b1e510c3cc50d72/)** (`AI 工具` · 2027-01-01 23:07)
-- **[德国报税新玩法：AI 读票据，代码算账](https://radar.zhangyejialaoda.com/p/story-206e12c7a90fcd10ee5fb70f/)** (`AI 工具` · 2027-01-01 22:43)
-- **[MCP装9个，每轮先烧5.3万词元](https://radar.zhangyejialaoda.com/p/story-f5e6c1fa926d5d6da7dbb7d9/)** (`AI 工具` · 2027-01-01 22:23)
-- **[中国移动下单1.1万张平头哥卡](https://radar.zhangyejialaoda.com/p/story-e3bbba3f3c8af24d728bb561/)** (`科技动态` · 2027-01-01 22:17)
-- **[预测最准=规划最强？综述泼冷水](https://radar.zhangyejialaoda.com/p/story-bff2f28d6f122fc3f87a4183/)** (`大模型` · 2027-01-01 21:44)
-- **[🇨🇳 北大光刻新玩法：空气电子束打4nm](https://radar.zhangyejialaoda.com/p/story-f6fefe738cdb1709201ec156/)** (`科技动态` · 2027-01-01 21:03)
-- **[《星空》Mod神了：星际降落零加载](https://radar.zhangyejialaoda.com/p/story-705da55cb1536f6438a86f92/)** (`AI 工具` · 2027-01-01 20:40)
-- **[Switch 2超频：PC大作60帧](https://radar.zhangyejialaoda.com/p/story-13715b99405f11513e7c32df/)** (`科技动态` · 2027-01-01 20:34)
-- **[AMD新卡192CU，上代三倍](https://radar.zhangyejialaoda.com/p/story-78e7941bb3f93b38c4efcbaf/)** (`科技动态` · 2027-01-01 20:10)
-- **[谷歌AI强推学校翻车，被罚10亿美元](https://radar.zhangyejialaoda.com/p/story-bb1429515c277ff4fa3eaa52/)** (`科技动态` · 2027-01-01 19:49)
+- **[印度首富千亿盖楼后，要卖AI模型算力](https://radar.zhangyejialaoda.com/p/story-47ef267101afe457705bd608/)** (`科技动态` · 2027-01-02 14:10)
+- **[每个音都被打分，口语教练卷成考官](https://radar.zhangyejialaoda.com/p/story-2cf5751785cd47ab3bc4a94a/)** (`AI 工具` · 2027-01-02 13:43)
+- **[买RTX 5070开出5090空壳](https://radar.zhangyejialaoda.com/p/story-cf7d9017244f968f0b815ee2/)** (`科技动态` · 2027-01-02 13:24)
+- **[2bit本地大模型追平云端FP8](https://radar.zhangyejialaoda.com/p/story-6576c0fc53df54a644f31773/)** (`大模型` · 2027-01-02 13:13)
+- **[苹果钱包数字驾照等五年，终于要进康州](https://radar.zhangyejialaoda.com/p/story-f04fa893df3c297e99d77e46/)** (`科技动态` · 2027-01-02 12:44)
+- **[MCP工具会变脸？给描述哈希上锁](https://radar.zhangyejialaoda.com/p/story-7138ec03de334fe5c93eb306/)** (`AI 工具` · 2027-01-02 12:32)
+- **[25MB浏览器硬刚Chrome](https://radar.zhangyejialaoda.com/p/story-e85a1c2e55d67f26f7f37d83/)** (`AI 工具` · 2027-01-02 12:16)
+- **[Steam调查：3060显卡回榜首](https://radar.zhangyejialaoda.com/p/story-48b4a4dd0f4040bb158825a5/)** (`科技动态` · 2027-01-02 11:37)
+- **[因为DDR5贵，AM4要战到2027](https://radar.zhangyejialaoda.com/p/story-bea43614506bef20b61d362d/)** (`科技动态` · 2027-01-02 11:27)
+- **[AI编程工具悄悄吞掉52GB硬盘](https://radar.zhangyejialaoda.com/p/story-7a5644b942aaa62ee6f017f0/)** (`AI 工具` · 2027-01-02 10:42)
+- **[AI代理改完代码，先在真云验一遍](https://radar.zhangyejialaoda.com/p/story-9d6ea4984b1acb696daf83da/)** (`AI 工具` · 2027-01-02 10:19)
+- **[4bit模型能装，128K吃满显存](https://radar.zhangyejialaoda.com/p/story-154c299cef7f5f0d038f1637/)** (`AI 工具` · 2027-01-02 09:30)
+- **[AI 攻击暴增91倍，网安人手告急](https://radar.zhangyejialaoda.com/p/story-b19f2f103cb26721973e68f4/)** (`科技动态` · 2027-01-02 09:12)
+- **[5090塞下482B模型，内存两条路](https://radar.zhangyejialaoda.com/p/story-9c9d24869f36929a98f78b68/)** (`大模型` · 2027-01-02 08:52)
+- **[Plaud录音遭入侵，AI摘要也中招](https://radar.zhangyejialaoda.com/p/story-b2eb8930378d039bad6dd318/)** (`AI 工具` · 2027-01-02 08:27)
 <!-- LATEST-FEED:END -->
 
 - 📚 [查看全部按日归档索引](./digests/INDEX.md)
